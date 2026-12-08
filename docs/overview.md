@@ -24,18 +24,18 @@ Stage 2 is performed in Python with the `RNAcola` class, which inherits from `Sp
 
 | Step | What it does | Tutorial section |
 |---|---|---|
-| 1. Build the colocation network | Filter gene pairs by `p_value` (or a user-specified threshold) and build an undirected network with genes as nodes and significant colocation relationships as edges. | [Building communities](https://rnacola.readthedocs.io/tutorials/merfish.html#building-communities) |
-| 2. Community detection | Partition the network with the Leiden algorithm. Genes in the same community tend to colocalize spatially and may share biological processes or subcellular localization. | [Building communities](https://rnacola.readthedocs.io/tutorials/merfish.html#building-communities) |
-| 3. Subcellular localization enrichment | Using an organelle marker gene table, apply Fisher's exact test to each community and each localization region (nucleus, cytoplasm, membrane, …) to test whether a community is enriched in a given subcellular region. | [Community subcellular localization annotation](https://rnacola.readthedocs.io/tutorials/merfish.html#community-subcellular-localization-annotation) |
-| 4. Functional enrichment | Submit each community's gene list to DAVID for GO and other functional enrichment analyses, testing for enriched biological processes, molecular functions, or pathways. | [Community functional analysis](https://rnacola.readthedocs.io/tutorials/merfish.html#community-functional-analysis) |
-| 5. Visual inspection | Render the transcripts of a community's genes over the morphology image to confirm the spatial pattern directly. | [View community gene distribution](https://rnacola.readthedocs.io/tutorials/merfish.html#view-community-gene-distribution) |
-| 6. Per-cell and per-boundary scores | Compute the per-cell colocalization score (`lscore`) and test whether a gene's transcripts are enriched near a given boundary, such as the nuclear membrane. | [Computing lscore](https://rnacola.readthedocs.io/tutorials/merfish.html#computing-lscore) |
+| 1. Build the colocation network | Filter gene pairs by `p_value` (or a user-specified threshold) and build an undirected network with genes as nodes and significant colocation relationships as edges. | [Building communities](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html#building-communities) |
+| 2. Community detection | Partition the network with the Leiden algorithm. Genes in the same community tend to colocalize spatially and may share biological processes or subcellular localization. | [Building communities](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html#building-communities) |
+| 3. Subcellular localization enrichment | Using an organelle marker gene table, apply Fisher's exact test to each community and each localization region (nucleus, cytoplasm, membrane, …) to test whether a community is enriched in a given subcellular region. | [Community subcellular localization annotation](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html#community-subcellular-localization-annotation) |
+| 4. Functional enrichment | Submit each community's gene list to DAVID for GO and other functional enrichment analyses, testing for enriched biological processes, molecular functions, or pathways. | [Community functional analysis](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html#community-functional-analysis) |
+| 5. Visual inspection | Render the transcripts of a community's genes over the morphology image to confirm the spatial pattern directly. | [View community gene distribution](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html#view-community-gene-distribution) |
+| 6. Per-cell and per-boundary scores | Compute the per-cell colocalization score (`lscore`) and test whether a gene's transcripts are enriched near a given boundary, such as the nuclear membrane. | [Computing lscore](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html#computing-lscore) |
 
 Step-by-step tutorials, with code and figures, are available for three platforms:
 
-- [MERFISH tutorial](https://rnacola.readthedocs.io/tutorials/merfish.html)
-- [NanoString tutorial](https://rnacola.readthedocs.io/tutorials/nanostring.html)
-- [Xenium tutorial](https://rnacola.readthedocs.io/tutorials/xenium.html)
+- [MERFISH tutorial](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html)
+- [NanoString tutorial](https://rnacola.readthedocs.io/en/latest/tutorials/nanostring.html)
+- [Xenium tutorial](https://rnacola.readthedocs.io/en/latest/tutorials/xenium.html)
 
 ## 2. Before you start
 
@@ -191,15 +191,15 @@ go_df = rdata.run_david_go(ensg_list, "you@example.com")
 
 The complete analysis, including visualization and the per-cell `lscore`, is demonstrated in the tutorials:
 
-- [MERFISH tutorial](https://rnacola.readthedocs.io/tutorials/merfish.html)
-- [NanoString tutorial](https://rnacola.readthedocs.io/tutorials/nanostring.html)
-- [Xenium tutorial](https://rnacola.readthedocs.io/tutorials/xenium.html)
+- [MERFISH tutorial](https://rnacola.readthedocs.io/en/latest/tutorials/merfish.html)
+- [NanoString tutorial](https://rnacola.readthedocs.io/en/latest/tutorials/nanostring.html)
+- [Xenium tutorial](https://rnacola.readthedocs.io/en/latest/tutorials/xenium.html)
 
 ## Additional resources
 
-- [API reference](https://rnacola.readthedocs.io/api.html) — all public methods and their parameters
-- [Quick start](https://rnacola.readthedocs.io/quickstart.html)
-- [Command-line reference](https://rnacola.readthedocs.io/cli.html)
+- [API reference](https://rnacola.readthedocs.io/en/latest/api.html) — all public methods and their parameters
+- [Quick start](https://rnacola.readthedocs.io/en/latest/quickstart.html)
+- [Command-line reference](https://rnacola.readthedocs.io/en/latest/cli.html)
 
 ## Acknowledgments
 
