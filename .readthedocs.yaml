@@ -1,0 +1,27 @@
+# Read the Docs build configuration for RNAcola.
+# Docs: https://docs.readthedocs.io/en/stable/config-file/v2.html
+#
+# The docs are built by Sphinx from docs/conf.py. Note that conf.py itself
+# syncs README.md -> docs/overview.md and tutorials/*.ipynb ->
+# docs/tutorials/ at import time, so Read the Docs (which only runs
+# `sphinx-build`, never build_docs.py) always picks up the current sources.
+
+version: 2
+
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.11"
+
+sphinx:
+  configuration: docs/conf.py
+  fail_on_warning: false
+
+python:
+  install:
+    - requirements: docs/requirements.txt
+    # The package is intentionally NOT installed: conf.py puts rnacola/ on
+    # sys.path and mocks the heavy runtime dependencies via
+    # autodoc_mock_imports, which is enough for autodoc to read docstrings.
+    # Installing it would pull in spatialdata and friends, which is slow and
+    # unnecessary for a docs build.

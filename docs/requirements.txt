@@ -1,0 +1,4 @@
+# Dependencies for building this documentation (independent of the analysis runtime dependencies)
+sphinx>=7.0
+sphinx-rtd-theme>=2.0
+myst-nb>=1.0
