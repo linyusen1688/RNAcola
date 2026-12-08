@@ -66,8 +66,6 @@ Run the following command in the project root directory:
 pip install .
 ```
 
-Here `rnacola/` is the package directory.
-
 ### 2.3 Choosing the clscore implementation
 
 Stage 1 is available in two implementations with **identical parameters and identical output**:
