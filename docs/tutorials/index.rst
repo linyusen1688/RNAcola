@@ -17,7 +17,7 @@ be included automatically.
      - Cells
    * - MERFISH
      - This note describes how to import SpatialData data into RNAcola and, on that basis, carry out subcellular...
-     - 39
+     - 36
    * - NanoString
      - This note describes how to import SpatialData data into RNAcola and, on that basis, carry out subcellular...
      - 35
